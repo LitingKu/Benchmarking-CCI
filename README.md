@@ -8,7 +8,7 @@ This repository contains the source code and analysis workflows for benchmarking
 
 ## Citation
 
-If you find this repository useful or use the code in your research, please cite our paper:
+If you find this repository useful or use the code in your research, please consider cite our paper:
 
 Ku, LT., Bernard, V., Min, J. et al. Benchmarking tools for deciphering cellular crosstalk in spatially-resolved transcriptomics. *Genome Biology* 27, 163 (2026).
 
